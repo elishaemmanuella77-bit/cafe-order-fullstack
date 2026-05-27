@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Java / Spring Boot
+target/
+*.class
+
+# Node / React
+node_modules/
+dist/
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
